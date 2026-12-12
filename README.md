@@ -37,7 +37,13 @@ pip install -r requirements.txt
 
 ## Usage
 
-**1. Launching the Interactive Dashboard**
+**Quick Start (Hosted Dashboard)**
+
+View the dashboard on [shinyapps.io](https://4qd3zs-moi-nicholas.shinyapps.io/coffee-analysis1/).
+
+*Note: The hosted app can take a long time to load.*
+
+**1. Launching the Interactive Dashboard Locally**
 To start the local server and launch the Shiny app, run the following command in your terminal:
 
 ```bash
